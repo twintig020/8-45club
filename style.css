@@ -50,15 +50,16 @@ h3 { font-size: 26px; font-weight: 900; font-style: italic; margin-bottom: 8px; 
 
 /* Hero */
 .hero { padding: 56px 0 80px; text-align: center; }
-.kicker { margin: 0; font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: var(--lime); }
+.kicker { margin: 0 0 32px; font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.2em; color: var(--lime); }
 .clock {
   font-size: clamp(140px, 38vw, 380px);
   font-weight: 900;
   font-style: italic;
   letter-spacing: -0.04em;
   line-height: 0.9;
-  margin: 8px 0 24px;
+  margin: 8px 0 16px;
 }
+.clock .club { display: block; font-size: 0.32em; letter-spacing: 0.02em; color: var(--lime); margin-top: 0.05em; }
 .stats {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
