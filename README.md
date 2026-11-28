@@ -2,7 +2,7 @@
 
 Сайт клуба: один файл `index.html` и стили в `style.css`. Без фреймворков и без сборки.
 
-Сайт: https://845club.pages.dev
+Сайт: https://8-45club.pages.dev
 
 ## Как редактировать
 
@@ -35,9 +35,9 @@ Cloudflare Pages следит за веткой `main`. Каждый push в `ma
 Первая настройка (один раз, делает владелец аккаунта Cloudflare):
 
 1. dash.cloudflare.com → **Workers & Pages** → **Create** → вкладка **Pages** → **Connect to Git**.
-2. Выбрать репозиторий `8.45club`.
+2. Выбрать репозиторий `8-45club`.
 3. Framework preset: **None**. Build command: пусто. Build output directory: `/`.
-4. Project name: `845club` (точки в имени Cloudflare не разрешает; адрес будет `845club.pages.dev`).
+4. Project name: `8-45club` (тогда адрес будет `8-45club.pages.dev`).
 5. **Save and Deploy**.
 
 ## Как добавить Сашу
