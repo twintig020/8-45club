@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>8:45 Club</title>
-  <meta name="description" content="8:45 Club. Training every workday at 8:45. Goal: 8 pull-ups by age 45. Only €1,022.45 a month incl. VAT.">
+  <meta name="description" content="8:45 Club. Training every workday at 8:45. Goal: 8 pull-ups by age 45. Only €845 a month.">
   <meta name="theme-color" content="#0b0b0b">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -27,7 +27,7 @@
     <h1 class="clock">8:45</h1>
     <div class="stats">
       <div class="stat"><span class="num">8</span><span class="lbl" data-t="goal">pull-ups by age 45</span></div>
-      <div class="stat"><span class="num" data-price="1">€1,022.45</span><span class="lbl" data-t="perMonth">per month incl. VAT</span></div>
+      <div class="stat"><span class="num" data-price="1">€845</span><span class="lbl" data-t="perMonth">per month</span></div>
     </div>
   </div>
 </header>
@@ -69,7 +69,7 @@
         </div>
       </article>
     </div>
-    <p class="note" data-t="note">Total: two completely unprofessional coaches. Costs {P} a month.</p>
+    <p class="note" data-t="note">Total: two completely unprofessional coaches. Costs €845 a month.</p>
   </div>
 </section>
 
@@ -81,14 +81,13 @@
       <div class="tracker-body">
         <p class="tracker-top" data-t="debtTop">Parma has not paid since 5 May 2026</p>
         <p class="tracker-num" id="debt-gross">…</p>
-        <p class="tracker-lbl" data-t="debtLbl">Parma's debt, incl. 21% VAT*</p>
+        <p class="tracker-lbl" data-t="debtLbl">Parma's debt</p>
         <div class="tracker-row">
           <div><span class="num" id="debt-months">…</span><span class="lbl" id="debt-months-lbl"></span></div>
           <div><span class="num" id="debt-days">…</span><span class="lbl" id="debt-days-lbl"></span></div>
         </div>
       </div>
     </div>
-    <p class="fine" data-t="vatFine">* The 21% VAT rate is just an example. We are not accountants. We are not even coaches.</p>
   </div>
 </section>
 
@@ -96,14 +95,13 @@
   <div class="wrap">
     <h2 data-t="hPrices">What's included and what it costs</h2>
     <ul class="prices">
-      <li><p data-t="pMember">Club membership: training every workday at 8:45 and two unprofessional coaches</p><b data-t="perMo">{P}/mo</b></li>
-      <li><p data-t="pCoffee">Coffee. Every morning Sasha hands over a thermo cup of fresh filter coffee from interesting beans</p><b data-t="plusPerMo">+{P}/mo</b></li>
-      <li><p data-t="pMusic">Your own music on the small JBL speaker. Once</p><b data-t="plusPerMo">+{P}/mo</b></li>
-      <li><p data-t="pOnlyfans">OnlyFans: one unblurred torso photo per month. Mediocre bodies of ordinary office workers. There will be no other content</p><b data-t="plusPerMo">+{P}/mo</b></li>
+      <li><p data-t="pMember">Club membership: training every workday at 8:45 and two unprofessional coaches</p><b data-t="perMo">€845/mo</b></li>
+      <li><p data-t="pCoffee">Coffee. Every morning Sasha hands over a thermo cup of fresh filter coffee from interesting beans</p><b data-t="plusPerMo">+€845/mo</b></li>
+      <li><p data-t="pMusic">Your own music on the small JBL speaker. Once</p><b data-t="plusPerMo">+€845/mo</b></li>
+      <li><p data-t="pOnlyfans">OnlyFans: one unblurred torso photo per month. Mediocre bodies of ordinary office workers. There will be no other content</p><b data-t="plusPerMo">+€845/mo</b></li>
       <li class="na"><p data-t="pWeather">Talking about the weather</p><b data-t="notForSale">Not for sale</b></li>
       <li class="free"><p data-t="pBreakfast">Wednesday breakfast: fried eggs on bread and the coffee Sasha brought</p><b data-t="free">Free</b></li>
     </ul>
-    <p class="fine" data-t="pricesFine">All prices include 21% VAT ({NET} without VAT).</p>
   </div>
 </section>
 
@@ -126,7 +124,7 @@
       </div>
       <div class="rule">
         <h3 data-t="r4h">Wednesday</h3>
-        <p data-t="r4">After training we go for breakfast at a local diner. Free for club members. If {P} feels expensive, remember the eggs.</p>
+        <p data-t="r4">After training we go for breakfast at a local diner. Free for club members. If €845 feels expensive, remember the eggs.</p>
       </div>
     </div>
   </div>
@@ -136,7 +134,7 @@
   <div class="wrap">
     <h2 data-t="hJoin">Join</h2>
     <p class="join-text" data-t="joinText">You don't know how to find us. But try starting with {IG}</p>
-    <p class="join-price"><span class="amount" data-price="1">€1,022.45</span><span data-t="perMonthShort">/mo incl. VAT</span></p>
+    <p class="join-price"><span class="amount" data-price="1">€845</span><span data-t="perMonthShort">/mo</span></p>
     <a class="btn btn-black" href="https://checkout.revolut.com/payment-link/053c1d0e-20d7-44a1-8165-e81e7fdfe503" target="_blank" rel="noopener" data-t="pay">Pay</a>
   </div>
 </section>
@@ -146,10 +144,8 @@
 </footer>
 
 <script>
-  // Prices. Base fee €845 per month without VAT, shown everywhere with 21% VAT.
+  // Price: €845 per month for everything.
   const FEE = 845;
-  const VAT = 0.21;
-  const GROSS = Math.round(FEE * (1 + VAT) * 100) / 100; // 1022.45
   // Parma's debt: first unpaid month 5 May 2026, one more month every 5th.
   const START = { y: 2026, m: 4, d: 5 }; // JS months start at 0: 4 = May
   const IG = '<a href="https://www.instagram.com/8.45club/" target="_blank" rel="noopener">instagram.com/8.45club</a>';
@@ -161,7 +157,7 @@
       title: "8:45 Club",
       kicker: "Every workday",
       goal: "pull-ups by age 45",
-      perMonth: "per month incl. VAT",
+      perMonth: "per month",
       hTraining: "Training in progress",
       hWho: "Who we are",
       pashaName: "Pavel Kozlov",
@@ -174,10 +170,9 @@
       note: "Total: two completely unprofessional coaches. Costs {P} a month.",
       hDebt: "Wall of shame",
       debtTop: "Parma has not paid since 5 May 2026",
-      debtLbl: "Parma's debt, incl. 21% VAT*",
+      debtLbl: "Parma's debt",
       months: (n) => (n === 1 ? "month" : "months") + " unpaid",
       days: (n) => (n === 1 ? "day" : "days") + " until +{P}",
-      vatFine: "* The 21% VAT rate is just an example. We are not accountants. We are not even coaches.",
       hPrices: "What's included and what it costs",
       pMember: "Club membership: training every workday at 8:45 and two unprofessional coaches",
       pCoffee: "Coffee. Every morning Sasha hands over a thermo cup of fresh filter coffee from interesting beans",
@@ -189,7 +184,6 @@
       plusPerMo: "+{P}/mo",
       notForSale: "Not for sale",
       free: "Free",
-      pricesFine: "All prices include 21% VAT ({NET} without VAT).",
       hRules: "Rules and rituals",
       r1h: "Cup exchange",
       r1: "Every morning Sasha gives Pasha a thermo cup of coffee. Pasha gives Sasha a pre-workout drink. It is a ritual.",
@@ -201,7 +195,7 @@
       r4: "After training we go for breakfast at a local diner. Free for club members. If {P} feels expensive, remember the eggs.",
       hJoin: "Join",
       joinText: "You don't know how to find us. But try starting with {IG}",
-      perMonthShort: "/mo incl. VAT",
+      perMonthShort: "/mo",
       pay: "Pay",
       footer: "8:45 Club. Goal: 8 pull-ups by age 45."
     },
@@ -209,7 +203,7 @@
       title: "Club 8:45",
       kicker: "Elke werkdag",
       goal: "keer optrekken op je 45e",
-      perMonth: "per maand incl. btw",
+      perMonth: "per maand",
       hTraining: "Training bezig",
       hWho: "Wie zijn wij",
       pashaName: "Pavel Kozlov",
@@ -222,10 +216,9 @@
       note: "Totaal: twee volkomen onprofessionele trainers. Kost {P} per maand.",
       hDebt: "Schandpaal",
       debtTop: "Parma heeft sinds 5 mei 2026 niet betaald",
-      debtLbl: "Schuld van Parma, incl. 21% btw*",
+      debtLbl: "Schuld van Parma",
       months: (n) => (n === 1 ? "maand" : "maanden") + " niet betaald",
       days: (n) => (n === 1 ? "dag" : "dagen") + " tot +{P}",
-      vatFine: "* Het btw-tarief van 21% is maar een voorbeeld. Wij zijn geen boekhouders. Wij zijn niet eens trainers.",
       hPrices: "Wat zit erin en wat kost het",
       pMember: "Clublidmaatschap: elke werkdag training om 8:45 en twee onprofessionele trainers",
       pCoffee: "Koffie. Elke ochtend geeft Sasha een thermosbeker met verse filterkoffie van bijzondere bonen",
@@ -237,7 +230,6 @@
       plusPerMo: "+{P}/mnd",
       notForSale: "Niet te koop",
       free: "Gratis",
-      pricesFine: "Alle prijzen zijn incl. 21% btw ({NET} excl. btw).",
       hRules: "Regels en rituelen",
       r1h: "Bekers ruilen",
       r1: "Elke ochtend geeft Sasha Pasha een thermosbeker koffie. Pasha geeft Sasha een pre-workoutdrankje. Dat is een ritueel.",
@@ -249,7 +241,7 @@
       r4: "Na de training gaan we ontbijten in een eettentje in de buurt. Gratis voor leden. Vind je {P} duur, denk dan aan de eieren.",
       hJoin: "Lid worden",
       joinText: "Je weet niet hoe je ons kunt vinden. Maar begin eens bij {IG}",
-      perMonthShort: "/mnd incl. btw",
+      perMonthShort: "/mnd",
       pay: "Betalen",
       footer: "Club 8:45. Doel: 8 keer optrekken op je 45e."
     },
@@ -257,7 +249,7 @@
       title: "Клуб 8:45",
       kicker: "Каждый рабочий день",
       goal: "подтягиваний к 45 годам",
-      perMonth: "в месяц с НДС",
+      perMonth: "в месяц",
       hTraining: "Тренировка идёт",
       hWho: "Кто мы",
       pashaName: "Павел Козлов",
@@ -270,10 +262,9 @@
       note: "Итого: два абсолютно непрофессиональных тренера. Стоит {P} в месяц.",
       hDebt: "Доска позора",
       debtTop: "Парма не платит с 5 мая 2026",
-      debtLbl: "Долг Пармы, с НДС 21%*",
+      debtLbl: "Долг Пармы",
       months: (n) => ruPlural(n, "месяц", "месяца", "месяцев") + " без оплаты",
       days: (n) => ruPlural(n, "день", "дня", "дней") + " до +{P}",
-      vatFine: "* Ставка НДС 21% указана для примера. Мы не бухгалтеры, мы даже не тренеры.",
       hPrices: "Что входит и сколько стоит",
       pMember: "Членство в клубе: тренировка каждый рабочий день в 8:45 и два непрофессиональных тренера",
       pCoffee: "Кофе. Каждое утро Саша отдаёт термостакан со свежим фильтром из интересных зёрен",
@@ -285,7 +276,6 @@
       plusPerMo: "+{P}/мес",
       notForSale: "Не продаётся",
       free: "Бесплатно",
-      pricesFine: "Все цены с НДС 21% ({NET} без НДС).",
       hRules: "Правила и церемонии",
       r1h: "Обмен стаканами",
       r1: "Каждое утро Саша отдаёт Паше термостакан с кофе. Паша отдаёт Саше предтренировочный напиток. Это ритуал.",
@@ -297,7 +287,7 @@
       r4: "После тренировки идём завтракать в местную забегаловку. Для членов клуба бесплатно. Если кажется, что {P} дорого, вспомните про яйца.",
       hJoin: "Вступить",
       joinText: "Вы не знаете, как нас найти. Но попробуйте начать с {IG}",
-      perMonthShort: "/мес с НДС",
+      perMonthShort: "/мес",
       pay: "Оплатить",
       footer: "Клуб 8:45. Цель: 8 подтягиваний к 45 годам."
     },
@@ -305,7 +295,7 @@
       title: "8:45 俱乐部",
       kicker: "每个工作日",
       goal: "个引体向上，45 岁前达成",
-      perMonth: "每月，含增值税",
+      perMonth: "每月",
       hTraining: "训练进行中",
       hWho: "我们是谁",
       pashaName: "帕维尔·科兹洛夫",
@@ -318,10 +308,9 @@
       note: "总结：两位完全不专业的教练。每月只要 {P}。",
       hDebt: "耻辱榜",
       debtTop: "帕尔玛自 2026 年 5 月 5 日起未付款",
-      debtLbl: "帕尔玛的欠款，含 21% 增值税*",
+      debtLbl: "帕尔玛的欠款",
       months: () => "个月未付款",
       days: () => "天后再加 +{P}",
-      vatFine: "* 21% 的增值税率仅为示例。我们不是会计，我们甚至不是教练。",
       hPrices: "包含什么，价格多少",
       pMember: "俱乐部会员：每个工作日 8:45 训练，外加两位不专业的教练",
       pCoffee: "咖啡。每天早上萨沙递上一杯保温杯装的新鲜手冲咖啡，用的是有意思的豆子",
@@ -333,7 +322,6 @@
       plusPerMo: "+{P}/月",
       notForSale: "不出售",
       free: "免费",
-      pricesFine: "所有价格均含 21% 增值税（不含税 {NET}）。",
       hRules: "规矩与仪式",
       r1h: "交换杯子",
       r1: "每天早上萨沙把一杯咖啡递给帕沙，帕沙把训练前饮料递给萨沙。这是仪式。",
@@ -345,7 +333,7 @@
       r4: "训练后我们去附近的小餐馆吃早餐。会员免费。如果你觉得 {P} 太贵，想想那些鸡蛋。",
       hJoin: "加入",
       joinText: "你不知道怎么找到我们。不过可以先从 {IG} 开始",
-      perMonthShort: "/月，含增值税",
+      perMonthShort: "/月",
       pay: "付款",
       footer: "8:45 俱乐部。目标：45 岁前做到 8 个引体向上。"
     }
@@ -359,11 +347,11 @@
   }
 
   function eur(x, lang) {
-    return "€" + x.toLocaleString(LOCALE[lang], { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return "€" + x.toLocaleString(LOCALE[lang], { maximumFractionDigits: 0 });
   }
 
   function fill(s, lang) {
-    return s.replaceAll("{P}", eur(GROSS, lang)).replaceAll("{NET}", eur(FEE, lang)).replace("{IG}", IG);
+    return s.replaceAll("{P}", eur(FEE, lang)).replace("{IG}", IG);
   }
 
   function monthsOwed(now) {
@@ -381,7 +369,7 @@
       const v = t[el.dataset.t];
       if (typeof v === "string") el.innerHTML = fill(v, lang);
     });
-    document.querySelectorAll("[data-price]").forEach((el) => { el.textContent = eur(GROSS, lang); });
+    document.querySelectorAll("[data-price]").forEach((el) => { el.textContent = eur(FEE, lang); });
     document.querySelectorAll(".langs button").forEach((b) => b.classList.toggle("on", b.dataset.lang === lang));
 
     const now = new Date();
@@ -390,7 +378,7 @@
     if (now.getDate() >= START.d) next = new Date(now.getFullYear(), now.getMonth() + 1, START.d);
     const daysLeft = Math.ceil((next - now) / 86400000);
 
-    document.getElementById("debt-gross").textContent = eur(Math.round(m * GROSS * 100) / 100, lang);
+    document.getElementById("debt-gross").textContent = eur(m * FEE, lang);
     document.getElementById("debt-months").textContent = m;
     document.getElementById("debt-months-lbl").textContent = fill(t.months(m), lang);
     document.getElementById("debt-days").textContent = daysLeft;
