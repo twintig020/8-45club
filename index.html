@@ -4,118 +4,141 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Клуб 8:45</title>
-  <meta name="description" content="Клуб 8:45. Тренировки каждый рабочий день в 8:45. Цель: 8 подтягиваний к 45 годам. Всего €845 в месяц.">
+  <meta name="description" content="Клуб 8:45. Тренировки каждый рабочий день в 8:45. Цель: 8 подтягиваний к 45 годам. Всего €1 022,45 в месяц с НДС.">
+  <meta name="theme-color" content="#0b0b0b">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💪</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,400;0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="hero">
-  <p class="eyebrow">Клуб для тех, кто готов платить</p>
-  <h1>8:45</h1>
-  <p class="lead">
-    Каждый рабочий день в&nbsp;<strong>8:45</strong> мы тренируемся вместе.
-    Наша цель: <strong>8</strong> подтягиваний к&nbsp;<strong>45</strong> годам.
-  </p>
-  <p class="price-big">€845<span>/мес, без НДС</span></p>
-  <a class="btn" href="#join">Хочу в клуб</a>
+<header class="hero block-black">
+  <div class="wrap">
+    <p class="kicker">Каждый рабочий день</p>
+    <h1 class="clock">8:45</h1>
+    <div class="stats">
+      <div class="stat"><span class="num">8</span><span class="lbl">подтягиваний</span></div>
+      <div class="stat"><span class="num">45</span><span class="lbl">лет</span></div>
+      <div class="stat"><span class="num">€1&nbsp;022,45</span><span class="lbl">в месяц с НДС</span></div>
+    </div>
+    <a class="btn btn-lime" href="#join">Хочу в клуб</a>
+  </div>
 </header>
 
-<main>
+<section class="block-orange">
+  <div class="wrap">
+    <h2>Тренировка идёт</h2>
+    <div class="videos">
+      <video class="loop" src="video/pullup.mp4" poster="video/pullup.jpg" autoplay muted loop playsinline preload="none" aria-label="Подтягивания на турнике"></video>
+      <video class="loop" src="video/row.mp4" poster="video/row.jpg" autoplay muted loop playsinline preload="none" aria-label="Тяга на петлях"></video>
+    </div>
+  </div>
+</section>
 
-  <section>
+<section class="block-yellow">
+  <div class="wrap">
     <h2>Кто мы</h2>
     <div class="cards">
       <article class="card">
-        <div class="avatar">🏋️</div>
-        <h3>Павел Козлов</h3>
-        <p>Тренер. Образования в области физкультуры нет. Каждое утро приносит предтренировочный напиток.</p>
+        <img src="img/pasha.webp" width="800" height="853" alt="Паша в тёмных очках" loading="lazy">
+        <div class="card-body">
+          <h3>Павел Козлов</h3>
+          <p>Тренер. Образования в области физкультуры нет. Каждое утро приносит предтренировочный напиток.</p>
+        </div>
       </article>
       <article class="card">
-        <div class="avatar">☕</div>
-        <h3>Александр Родный</h3>
-        <p>Тренер. Образования в области физкультуры тоже нет. Зато есть зёрна со всего мира и фильтр-кофе.</p>
+        <img src="img/sasha.webp" width="800" height="853" alt="Саша" loading="lazy">
+        <div class="card-body">
+          <h3>Александр Родный</h3>
+          <p>Тренер. Образования в области физкультуры тоже нет. Зато есть зёрна со всего мира и фильтр-кофе.</p>
+        </div>
       </article>
       <article class="card card-debt">
-        <div class="avatar">🐕</div>
-        <h3>Парма</h3>
-        <p>Участница. Ходит на все тренировки. Не платит.</p>
+        <span class="badge">Не платит</span>
+        <img src="img/parma.webp" width="800" height="1041" alt="Парма" loading="lazy">
+        <div class="card-body">
+          <h3>Парма</h3>
+          <p>Участница. Ходит на все тренировки. Не платит.</p>
+        </div>
       </article>
     </div>
-    <p class="note">Итого: два абсолютно непрофессиональных тренера. Стоит €845 в месяц.</p>
-  </section>
+    <p class="note">Итого: два абсолютно непрофессиональных тренера. Стоит €1&nbsp;022,45 в месяц.</p>
+  </div>
+</section>
 
-  <section class="debt" id="debt">
+<section class="block-black" id="debt">
+  <div class="wrap">
     <h2>Доска позора</h2>
-    <p>Парма не внесла ни одного взноса с <strong>5 мая 2026</strong>.</p>
-    <div class="debt-box">
-      <div>
-        <p class="debt-label">Долг без НДС</p>
-        <p class="debt-sum" id="debt-net">…</p>
-      </div>
-      <div>
-        <p class="debt-label">С НДС 21%*</p>
-        <p class="debt-sum small" id="debt-gross">…</p>
+    <div class="tracker">
+      <p class="tracker-top">Парма не платит с 5 мая 2026</p>
+      <p class="tracker-num" id="debt-gross">…</p>
+      <p class="tracker-lbl">Долг Пармы, с НДС 21%*</p>
+      <div class="tracker-row">
+        <div><span class="num" id="debt-months">…</span><span class="lbl" id="debt-months-lbl">месяцев без оплаты</span></div>
+        <div><span class="num" id="debt-days">…</span><span class="lbl" id="debt-days-lbl">дней до следующего счёта</span></div>
       </div>
     </div>
-    <p id="debt-details" class="note"></p>
     <p class="fine">* Ставка НДС 21% указана для примера. Мы не бухгалтеры, мы даже не тренеры.</p>
-  </section>
+  </div>
+</section>
 
-  <section>
+<section class="block-cyan">
+  <div class="wrap">
     <h2>Что входит и сколько стоит</h2>
-    <table class="prices">
-      <thead>
-        <tr><th>Услуга</th><th>Цена</th></tr>
-      </thead>
-      <tbody>
-        <tr><td>Членство в клубе: тренировка каждый рабочий день в 8:45 и два непрофессиональных тренера</td><td>€845/мес</td></tr>
-        <tr><td>Кофе. Каждое утро Саша отдаёт термостакан со свежим фильтром из интересных зёрен</td><td>+€845/мес</td></tr>
-        <tr><td>Своя музыка на маленькой JBL-колонке. Один раз</td><td>€845/мес</td></tr>
-        <tr><td>OnlyFans: одна фотография торса без блюра в месяц. Посредственные формы обычных офисных сотрудников. Другого контента не будет</td><td>€845/мес</td></tr>
-        <tr class="na"><td>Поговорить о погоде</td><td>Не продаётся</td></tr>
-        <tr class="free"><td>Завтрак по средам: жареные яйца на хлебе и кофе, который принёс Саша</td><td>Бесплатно</td></tr>
-      </tbody>
-    </table>
-    <p class="fine">Все цены без НДС.</p>
-  </section>
+    <ul class="prices">
+      <li><p>Членство в клубе: тренировка каждый рабочий день в 8:45 и два непрофессиональных тренера</p><b>€1&nbsp;022,45/мес</b></li>
+      <li><p>Кофе. Каждое утро Саша отдаёт термостакан со свежим фильтром из интересных зёрен</p><b>+€1&nbsp;022,45/мес</b></li>
+      <li><p>Своя музыка на маленькой JBL-колонке. Один раз</p><b>+€1&nbsp;022,45/мес</b></li>
+      <li><p>OnlyFans: одна фотография торса без блюра в месяц. Посредственные формы обычных офисных сотрудников. Другого контента не будет</p><b>+€1&nbsp;022,45/мес</b></li>
+      <li class="na"><p>Поговорить о погоде</p><b>Не продаётся</b></li>
+      <li class="free"><p>Завтрак по средам: жареные яйца на хлебе и кофе, который принёс Саша</p><b>Бесплатно</b></li>
+    </ul>
+    <p class="fine">Все цены с НДС 21% (€845 без НДС).</p>
+  </div>
+</section>
 
-  <section>
+<section class="block-green">
+  <div class="wrap">
     <h2>Правила и церемонии</h2>
     <div class="rules">
       <div class="rule">
-        <h3>☕ Обмен стаканами</h3>
+        <h3>Обмен стаканами</h3>
         <p>Каждое утро Саша отдаёт Паше термостакан с кофе. Паша отдаёт Саше предтренировочный напиток. Это ритуал.</p>
       </div>
-      <div class="rule">
-        <h3>📸 Первое число месяца</h3>
+      <div class="rule rule-photo">
+        <h3>Первое число месяца</h3>
         <p>Фотографируемся с голым торсом, чтобы отслеживать прогресс. Скоро эти же фото появятся на OnlyFans, но без блюра.</p>
+        <img src="img/torsos.webp" width="900" height="936" alt="Два торса под блюром у турника" loading="eager">
       </div>
       <div class="rule">
-        <h3>🌧️ Погоды нет</h3>
+        <h3>Погоды нет</h3>
         <p>Дождь, минус семь, ураган: мы делаем вид, что ничего не происходит, и тренируемся как обычно. Обсуждать погоду нельзя ни за какие деньги.</p>
       </div>
       <div class="rule">
-        <h3>🍳 Среда</h3>
-        <p>После тренировки идём завтракать в местную забегаловку. Для членов клуба бесплатно. Если кажется, что €845 дорого, вспомните про яйца.</p>
+        <h3>Среда</h3>
+        <p>После тренировки идём завтракать в местную забегаловку. Для членов клуба бесплатно. Если кажется, что €1&nbsp;022,45 дорого, вспомните про яйца.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="join" id="join">
+<section class="block-lime join" id="join">
+  <div class="wrap">
     <h2>Вступить</h2>
-    <p>Приходите в 8:45 в любой рабочий день. Деньги приносите с собой. Парма вам расскажет, что будет, если не принести.</p>
-    <p class="price-big">€845<span>/мес, без НДС</span></p>
-  </section>
+    <p class="join-text">Вы не знаете, как нас найти. Но попробуйте начать с <a href="https://www.instagram.com/8.45club/" target="_blank" rel="noopener">instagram.com/8.45club</a></p>
+    <p class="join-price">€1&nbsp;022,45<span>/мес с НДС</span></p>
+    <a class="btn btn-black" href="https://checkout.revolut.com/payment-link/053c1d0e-20d7-44a1-8165-e81e7fdfe503" target="_blank" rel="noopener">Оплатить</a>
+  </div>
+</section>
 
-</main>
-
-<footer>
+<footer class="block-black">
   <p>© <span id="year">2026</span> Клуб 8:45. Цель: 8 подтягиваний к 45 годам.</p>
 </footer>
 
 <script>
-  // Долг Пармы. Взнос €845 в месяц, первый неоплаченный: 5 мая 2026.
+  // Долг Пармы. Взнос €845 в месяц + НДС 21%, первый неоплаченный: 5 мая 2026.
   // Каждое 5-е число добавляется ещё один месяц долга.
   const FEE = 845;
   const VAT = 0.21;
@@ -134,21 +157,21 @@
     return many;
   }
 
-  const eur = (x) => "€" + Math.round(x).toLocaleString("ru-RU");
+  const eur = (x) => "€" + x.toLocaleString("ru-RU", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
   const now = new Date();
   const m = monthsOwed(now);
-  const net = m * FEE;
+  const gross = Math.round(m * FEE * (1 + VAT) * 100) / 100;
 
   let next = new Date(now.getFullYear(), now.getMonth(), START.d);
   if (now.getDate() >= START.d) next = new Date(now.getFullYear(), now.getMonth() + 1, START.d);
   const daysLeft = Math.ceil((next - now) / 86400000);
 
-  document.getElementById("debt-net").textContent = eur(net);
-  document.getElementById("debt-gross").textContent = eur(net * (1 + VAT));
-  document.getElementById("debt-details").textContent =
-    m + " " + plural(m, "месяц", "месяца", "месяцев") + " без оплаты. " +
-    "Следующие €845 добавятся через " + daysLeft + " " + plural(daysLeft, "день", "дня", "дней") + ".";
+  document.getElementById("debt-gross").textContent = eur(gross);
+  document.getElementById("debt-months").textContent = m;
+  document.getElementById("debt-months-lbl").textContent = plural(m, "месяц", "месяца", "месяцев") + " без оплаты";
+  document.getElementById("debt-days").textContent = daysLeft;
+  document.getElementById("debt-days-lbl").textContent = plural(daysLeft, "день", "дня", "дней") + " до +€1 022,45";
   document.getElementById("year").textContent = now.getFullYear();
 </script>
 
