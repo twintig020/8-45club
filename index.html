@@ -140,7 +140,7 @@
 </section>
 
 <footer class="block-black">
-  <p>© <span id="year">2026</span> <span data-t="footer">8:45 Club. Goal: 8 pull-ups by age 45.</span></p>
+  <p>© <span data-t="footer">April 2026 – today 8:45 Club. Goal: 8 pull-ups by age 45.</span></p>
 </footer>
 
 <script>
@@ -196,7 +196,7 @@
       joinText: "You don't know how to find us. But try starting with {IG}",
       perMonthShort: "/mo",
       pay: "Pay",
-      footer: "8:45 Club. Goal: 8 pull-ups by age 45."
+      footer: "April 2026 – today 8:45 Club. Goal: 8 pull-ups by age 45."
     },
     nl: {
       title: "Club 8:45",
@@ -241,7 +241,7 @@
       joinText: "Je weet niet hoe je ons kunt vinden. Maar begin eens bij {IG}",
       perMonthShort: "/mnd",
       pay: "Betalen",
-      footer: "Club 8:45. Doel: 8 keer optrekken op je 45e."
+      footer: "april 2026 – vandaag Club 8:45. Doel: 8 keer optrekken op je 45e."
     },
     ru: {
       title: "Клуб 8:45",
@@ -286,7 +286,7 @@
       joinText: "Вы не знаете, как нас найти. Но попробуйте начать с {IG}",
       perMonthShort: "/мес",
       pay: "Оплатить",
-      footer: "Клуб 8:45. Цель: 8 подтягиваний к 45 годам."
+      footer: "апрель 2026 – сегодня Клуб 8:45. Цель: 8 подтягиваний к 45 годам."
     },
     zh: {
       title: "8:45 俱乐部",
@@ -331,7 +331,7 @@
       joinText: "你不知道怎么找到我们。不过可以先从 {IG} 开始",
       perMonthShort: "/月",
       pay: "付款",
-      footer: "8:45 俱乐部。目标：45 岁前做到 8 个引体向上。"
+      footer: "2026 年 4 月至今 8:45 俱乐部。目标：45 岁前做到 8 个引体向上。"
     }
   };
 
@@ -379,7 +379,6 @@
     document.getElementById("debt-months-lbl").textContent = fill(t.months(m), lang);
     document.getElementById("debt-days").textContent = daysLeft;
     document.getElementById("debt-days-lbl").textContent = fill(t.days(daysLeft), lang);
-    document.getElementById("year").textContent = now.getFullYear();
 
     try { localStorage.setItem("lang", lang); } catch (e) {}
   }
